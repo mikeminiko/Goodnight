@@ -1,0 +1,4 @@
+#Wed Apr 15 14:12:31 CST 2026
+base.0=C\:\\Users\\34289\\Desktop\\AIsolo\\GoodNightReminder\\app\\build\\intermediates\\dex\\debug\\minifyDebugWithR8\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

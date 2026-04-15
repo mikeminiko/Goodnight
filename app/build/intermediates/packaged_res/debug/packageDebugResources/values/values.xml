@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_purple">#8B5CF6</color>
+    <color name="card_bg">#1E293B</color>
+    <color name="card_bg_hover">#334155</color>
+    <color name="colorAccent">#F472B6</color>
+    <color name="colorPrimary">#8B5CF6</color>
+    <color name="colorPrimaryDark">#7C3AED</color>
+    <color name="night_bg">#0F172A</color>
+    <color name="soft_blue">#60A5FA</color>
+    <color name="soft_green">#34D399</color>
+    <color name="soft_pink">#F472B6</color>
+    <color name="soft_purple">#9333EA</color>
+    <color name="soft_purple_light">#A78BFA</color>
+    <color name="text_hint">#64748B</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <string name="alarm_permission_message">请在设置中开启精确闹钟权限，否则提醒可能无法准时触发</string>
+    <string name="alarm_permission_title">需要闹钟权限</string>
+    <string name="app_name">晚安提醒</string>
+    <string name="final_reminder_content">如果你再不睡觉，我真的要放弃了</string>
+    <string name="final_reminder_title">最后提醒</string>
+    <string name="go_to_sleep">我准备睡觉了</string>
+    <string name="go_to_sleep_action">立马睡</string>
+    <string name="good_night">晚安</string>
+    <string name="location_privacy">不收集任何个人数据</string>
+    <string name="main_reminder_content">到睡觉时间了，别拖啦。</string>
+    <string name="main_reminder_title">该睡觉了</string>
+    <string name="not_set">未设置</string>
+    <string name="notification_channel_desc">晚安提醒通知通道</string>
+    <string name="notification_channel_name">晚安提醒</string>
+    <string name="pre_reminder_content">你计划%s睡觉，还有10分钟，可以准备收尾啦。</string>
+    <string name="pre_reminder_title">预备提醒</string>
+    <string name="quick_10">10分钟后</string>
+    <string name="quick_30">30分钟后</string>
+    <string name="quick_60">1小时后</string>
+    <string name="quick_actions">快捷设置</string>
+    <string name="relax_and_sleep">放松心情，享受美好的夜晚时光</string>
+    <string name="scheduled_time">计划睡觉时间</string>
+    <string name="set_sleep_time">设置睡觉时间</string>
+    <string name="snooze_10">再拖十分钟</string>
+    <string name="snooze_5">再拖五分钟</string>
+    <style name="TextSubtitle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="TextTime">
+        <item name="android:textSize">64sp</item>
+        <item name="android:textColor">@color/soft_purple_light</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+    </style>
+    <style name="TextTitle">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.GoodNightReminder" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_purple</item>
+        <item name="colorPrimaryDark">@color/night_bg</item>
+        <item name="colorAccent">@color/soft_pink</item>
+        <item name="android:windowBackground">@color/night_bg</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:statusBarColor">@color/night_bg</item>
+        <item name="android:navigationBarColor">@color/night_bg</item>
+    </style>
+</resources>
